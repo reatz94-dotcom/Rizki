@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EcoHero: Pahlawan Lingkungan",
+  "description": "Aplikasi edukasi interaktif untuk siswa mempelajari lingkungan hidup melalui misi harian, poin gamifikasi, dan asisten AI ramah lingkungan.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
